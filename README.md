@@ -39,6 +39,7 @@ A web-based collection of C programming assignments and a Number System Converte
 | 12 | Prime numbers from a unique array | Arrays, validation |
 | 13 | Digit series of a number | Strings |
 | 14 | Matrix multiplication | 2D arrays |
+| 15 | Sorting an array using Bubble Sort | Arrays, sorting |
 | 16 | Row sums of a 3×3 matrix | 2D arrays |
 | 17 | Column sums of a 3×3 matrix | 2D arrays |
 | 18 | Substring pattern of a string | Strings |
