@@ -47,6 +47,7 @@ A web-based collection of C programming assignments and a Number System Converte
 | 20 | Fibonacci series | Loops |
 
 ## Project 1: Number System Converter
+## Project 2: Student Data
 
 A menu-driven C program that converts numbers between four number systems using separate functions.
 
